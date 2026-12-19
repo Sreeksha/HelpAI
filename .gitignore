@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Generated at runtime by the server
+server/database/
+server/scrapedData.txt
+
+# Node / React
+node_modules/
+site/build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
